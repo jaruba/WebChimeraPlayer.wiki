@@ -1,0 +1,32 @@
+<source lang="javascript">.qmlLoaded( [function] )</source>
+
+'''Description:''' Attaches a function to the QML Loaded Event.
+
+<br />
+'' '''!''' Some functions can only be used after the QML Loaded Event has been triggered''
+
+'' '''!''' You do not need to use this function in Node-Webkit Apps, because it fires instantly.''
+
+<br />
+== Example Code ==
+
+This example loads a subtitle file after the QML Loaded Event has been triggered.
+
+<br />
+''HTML''
+
+<source lang="html5">
+<div id="player_wrapper"></div>
+</source>
+
+<br />
+''JavaScript''
+<source lang="javascript">
+wjs("#player_wrapper").addPlayer({ id: "webchimera", theme: "sleek", autoplay: 1 });
+
+wjs("#webchimera").addPlaylist("http://www.youtube.com/watch?v=ja1sjfnfjg0");
+
+wjs("#webchimera").qmlLoaded(function() {
+    this.startSubtitle("http://www.webchimera.org/sub/the_last_belle_2011_eng.srt");
+});
+</source>
