@@ -7,7 +7,7 @@
 
 '' '''!''' If you wish to use this function from the start, you must use it inside [[.qmlLoaded()]].''
 
-'' '''!''' In order to prevent the default action of [[Player Hotkeys|hotkeys]], use [[.preventDefault()]].''
+'' '''!''' In order to prevent the default action of [https://github.com/jaruba/WebChimeraPlayer/wiki/Hotkeys hotkeys], use [[.preventDefault()]].''
 
 '' '''!''' The events that end with "+" are key modifiers, so the event "ctrl+L" refers to when both "ctrl" and "L" are pressed at the same time.''
 
