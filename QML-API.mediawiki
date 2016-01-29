@@ -2,7 +2,7 @@ WebChimera Player comes with a QML API that offers advance use of the player and
 
 <br />
 == Functions ==
-All WebChimera Player QML API functions can be called with the <code>wjs.</code> prefix. Also see [[Plugin QML API|WebChimera Plugin QML API]]
+All WebChimera Player QML API functions can be called with the <code>wjs.</code> prefix. Also see [https://github.com/RSATom/WebChimera/wiki/QML-API WebChimera Plugin QML API]
 
 <br />
 === UI Interaction ===
