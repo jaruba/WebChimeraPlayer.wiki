@@ -1,4 +1,4 @@
-WebChimera Player comes with a QML API that offers advance use of the player and it's functionality. For the API to work, you will need to include [[Player QML API Header]] in your [[Player_Skinning#main.qml|main.qml]] and not change the QML Component IDs (as many functions reference those components by id).
+WebChimera Player comes with a QML API that offers advance use of the player and it's functionality. For the API to work, you will need to include [[Player QML API Header]] in your [[Player-Skinning|main.qml]] and not change the QML Component IDs (as many functions reference those components by id).
 
 <br />
 == Functions ==
