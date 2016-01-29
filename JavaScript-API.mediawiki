@@ -267,7 +267,7 @@ The settings parameters can only be called as [parameters] in the [[.addPlayer()
 
 '''multiscreen''' - Sets the UI to Multiscreen Mode. ''default is 0''
 
-'''mouseevents''' - Receive Mouse Events over the Video Layer from QML to JavaScript. ''default is 0''
+'''[[Mouse Events|mouseevents]]''' - Receive Mouse Events over the Video Layer from QML to JavaScript. ''default is 0''
 
 '''titleBar''' - Specifies when and if the Title Bar should be visible. (possible values can be "fullscreen", "minimized", "both" or "none") ''default is "fullscreen"''
 
@@ -288,6 +288,6 @@ Events can be caught with the [[.catchEvent()]] function
 
 '''[[.onKeyPressed()|Key Press Events]]''' - Hotkeys
 
-[[.preventDefault()|'''Prevent Events''']] - Prevent Default Actions of Button Clicks and Hotkeys
+'''[[.preventDefault()|Prevent Events]]''' - Prevent Default Actions of Button Clicks and Hotkeys
 
-[[List of Playback Event Functions|'''Playback Events''']] - Playback Related Event Functions
+'''[[List of Playback Event Functions|Playback Events]]''' - Playback Related Event Functions
