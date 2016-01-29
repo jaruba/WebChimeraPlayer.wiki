@@ -58,7 +58,7 @@ All WebChimera Player JavaScript API functions can be called with selectors as e
 
 === Playback Functions ===
 
-'''.addPlayer(settings)''' - Creates the player.
+'''[[.addPlayer()|.addPlayer(settings)]]''' - Creates the player.
 
 '''.startPlayer()''' - Starts playback.
 
@@ -80,7 +80,7 @@ All WebChimera Player JavaScript API functions can be called with selectors as e
 
 === Playlist Functions ===
 
-'''.addPlaylist(playlist)''' - Adds videos to the playlist. (also supports m3u files and advanced parameters)
+'''[[.addPlaylist()|.addPlaylist(playlist)]]''' - Adds videos to the playlist. (also supports m3u files and advanced parameters)
 
 '''.play()''' - Play current playlist item.
 
@@ -188,7 +188,7 @@ To add an external subtitle (supported: SUB, SRT and WebVTT) to the subtitle men
 
 '''.emitJsMessage(message)''' - Sends a message from JS to QML.
 
-'''.catchEvent(event,function)''' - Adds an event listener.
+'''[[.catchEvent()|.catchEvent(event,function)]]''' - Adds an event listener.
 
 <br />
 
@@ -280,13 +280,13 @@ The settings parameters can only be called as [parameters] in the [[.addPlayer()
 Events can be caught with the [[.catchEvent()]] function
 
 <br />
-[[.qmlLoaded()|'''QML Loaded''']] - Announces when the QML File was loaded in WebChimera Plugin.
+'''[[.qmlLoaded()|QML Loaded]]''' - Announces when the QML File was loaded in WebChimera Plugin.
 
-[[Mouse Events|'''Video Layer Mouse Events''']] - Receives JSON Encoded Mouse Events from inside WebChimera Player. (Cursor Position, Left Click, Right Click, Double Click)
+'''[[Mouse Events|Video Layer Mouse Events]]''' - Receives JSON Encoded Mouse Events from inside WebChimera Player. (Cursor Position, Left Click, Right Click, Double Click)
 
-[[.onClicked()|'''Button Click Events''']] - Player Button Click Events
+'''[[.onClicked()|Button Click Events]]''' - Player Button Click Events
 
-[[.onKeyPressed()|'''Key Press Events''']] - Hotkeys
+'''[[.onKeyPressed()|Key Press Events]]''' - Hotkeys
 
 [[.preventDefault()|'''Prevent Events''']] - Prevent Default Actions of Button Clicks and Hotkeys
 
