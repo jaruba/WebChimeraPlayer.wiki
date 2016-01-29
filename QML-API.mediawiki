@@ -1,0 +1,79 @@
+WebChimera Player comes with a QML API that offers advance use of the player and it's functionality. For the API to work, you will need to include [[Player QML API Header]] in your [[Player_Skinning#main.qml|main.qml]] and not change the QML Component IDs (as many functions reference those components by id).
+
+<br />
+== Functions ==
+All WebChimera Player QML API functions can be called with the <code>wjs.</code> prefix. Also see [[Plugin QML API|WebChimera Plugin QML API]]
+
+<br />
+=== UI Interaction ===
+<br />
+<code>.setText( message )</code>: Sets "message" as the text in the top right of the screen. (fades out after 3 seconds)
+
+<code>.togFullscreen()</code>: Toggle Fullscreen
+
+<code>.togglePlaylist()</code>: Open/Close Playlist Menu
+
+<code>.toggleSubtitles()</code>: Open/Close Subtitle Menu
+
+<code>.toggleUI()</code>: Show/Hide User Interface (top bar, toolbar, menus)
+
+<code>.showUI()</code>: Show User Interface
+
+<code>.hideUI()</code>: Hide User Interface
+
+<code>.toggleToolbar()</code>: Show/Hide Toolbar
+
+<br />
+
+=== External File Handling ===
+<br />
+<code>.playM3U( m3u-url )</code>: Loads and starts playing the M3U playlist file from "m3u-url"
+
+<code>.playSubtitles( subtitle-url )</code>: Loads and starts playing the subtitle file from "subtitle-url" (supports SUB and SRT)
+
+<code>.clearSubtitles()</code>: Removes the currently loaded Exterior or Interior Subtitle.
+
+<br />
+
+=== Playback ===
+<br />
+<code>.togPause()</code>: Toggle Pause
+
+<code>.rateTo( direction )</code>: Increases/Decreases playback speed. (direction can be "increase" or "decrease", default value is 1)
+
+<br />
+=== Video Navigation ===
+<br />
+<code>.nextFrame( milliseconds )</code>: Jump to [current-time] + [milliseconds]. (this will also pause playback)
+
+<code>.jumpTo( milliseconds )</code>: Jump to [current-time] +/- [milliseconds]. (number can be positive or negative)
+
+<br />
+
+=== Video Resize ===
+<br />
+<code>.changeZoom( zoom )</code>: "zoom" can be 0.25, 0.5, 1, 2, 3, etc (default is 1)
+
+<code>.changeAspect( aspect-ratio , type )</code>: "aspect-ratio" can be 1:1, 16:9, 2.21:1, etc, "type" can be "crop" or "ratio" (refers to aspect ratio)
+
+<code>.resetAspect()</code>: Default back to normal video's size / aspect ratio.
+
+<br />
+
+=== Audio ===
+<br />
+<code>.toggleMute()</code>: Toggle Audio Mute
+
+<code>.setMute( bool )</code>: Set Mute State. (can be true or false)
+
+<code>.volumeTo( int )</code>: Set volume to [current-volume] +/- [int]. (number can be positive or negative)
+
+<br />
+
+=== Time ===
+<br />
+<code>.getTime( milliseconds )</code>: Returns human readable time from [milliseconds] (format "00:00:00")
+
+<code>.getLengthTime()</code>: Returns human readable time from current video length (format "00:00:00")
+
+<code>.getLength()</code>: Returns milliseconds of current video length
