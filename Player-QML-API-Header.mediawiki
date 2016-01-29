@@ -1,6 +1,6 @@
 The QML API Header has been introduced in WebChimera NPAPI Player v1.0
 
-In order for the [https://github.com/jaruba/WebChimeraPlayer/wiki/QML-API Player QML API] to work in your [[Player_Skinning#main.qml|main.qml]] file, you will need to organize your QML Source with this structure:
+In order for the [https://github.com/jaruba/WebChimeraPlayer/wiki/QML-API Player QML API] to work in your [[Player_Skinning|main.qml]] file, you will need to organize your QML Source with this structure:
 
 <source lang="javascript">
 import QtQuick 2.1
