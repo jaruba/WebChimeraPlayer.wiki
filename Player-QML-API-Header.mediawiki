@@ -1,0 +1,32 @@
+The QML API Header has been introduced in WebChimera NPAPI Player v1.0
+
+In order for the [[Player QML API]] to work in your [[Player_Skinning#main.qml|main.qml]] file, you will need to organize your QML Source with this structure:
+
+<source lang="javascript">
+import QtQuick 2.1
+import QmlVlc 0.1
+import "./" as LoadSettings
+import "../../core" as JsLogic
+import "components" as Loader
+
+Rectangle {
+
+	// load core javascript functions and settings
+	property variant ui: {}
+	LoadSettings.UIsettings { id: skinData }
+	property var borderVisible: skinData.variables.settings.toolbar.borderVisible;
+	property var buttonWidth: skinData.variables.settings.toolbar.buttonWidth;
+	property var timeMargin: skinData.variables.settings.toolbar.timeMargin;
+	JsLogic.Settings { id: settings }
+	JsLogic.Functions { id: wjs }
+	JsLogic.Hotkeys { id: hotkeys }
+	JsLogic.Buttons { id: buttons }
+	// end load core javascript functions and settings
+	
+	id: theview;
+	color: ui.colors.videoBackground; // Set Video Background Color
+
+	// YOUR CODE HERE
+
+}
+</source>
