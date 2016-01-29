@@ -1,4 +1,4 @@
-WebChimera Player comes with a JavaScript Library (WebChimera.js) that offers an API with a wide range of functions.
+WebChimera NPAPI Player comes with a JavaScript Library (WebChimera.js) that offers an API with a wide range of functions.
 
 <br />
 == Selectors ==
