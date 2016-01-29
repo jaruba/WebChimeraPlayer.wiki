@@ -1,0 +1,62 @@
+<source lang="javascript">.addPlayer( [parameters] )</source>
+
+'''Description:''' Creates a WebChimera NPAPI Player object (with the specified player "id") inside the player wrapper (called as element with "wjs(element)") and loads the QML Source ("theme" parameter).
+
+<br />
+'' '''!''' A QML File cannot be loaded from your local machine due to security restrictions.''
+
+<br />
+== Parameters ==
+
+<br />
+'''id''' - ID of the player. (defaults to "webchimera")
+
+'''class''' - Class of the player. (defaults to "webchimeras")
+
+'''theme''' -  Can be the relative or direct path to qml file or the theme name (folder with same name must exist in /player/themes/). (defaults to "sleek" theme)
+
+'''toolbar''' -  If the toolbar should be visible or not. ''default is 1''
+
+'''hotkeys''' -  If the [https://github.com/jaruba/WebChimeraPlayer/wiki/Hotkeys hotkeys] should be enabled or not. ''default is 1''
+
+'''debug''' - Starts the Player in Debug Mode. (you will need to install [https://technet.microsoft.com/en-us/library/bb896647.aspx DebugView] to see the log)
+
+'''debugPlaylist''' - Starts the Player in Debug Playlist Mode. (possible values can be true or false) ''default is 0''
+
+'''digitalZoom''' - Starts the Player in Digital Zoom Mode. (allows up to 10x and can zoom on particular parts of the video)
+
+'''pip''' - Starts the Player with the Playlist's Picture in Picture Feature. (allows viewing 2 videos from the playlist at the same time and switching between them)
+
+'''autoplay''' - Video will start playback automatically. ''default is 0''
+
+'''mute''' - Mute the video on start. ''default is 0''
+
+'''loop''' - Replay the video on end. ''default is 0''
+
+'''allowfullscreen''' - Disables player Fullscreen Mode. ''default is 1''
+
+'''buffer''' -  Specifies the caching value (in milliseconds) for network resources. (also known as buffering cache)
+
+'''multiscreen''' - Sets the UI to Multiscreen Mode. ''default is 0''
+
+'''mouseevents''' - Receive Mouse Events from QML to JavaScript. ''default is 0''
+
+'''titleBar''' - Specifies when and if the Title Bar should be visible. (possible values can be "fullscreen", "minimized", "both" or "none") ''default is "fullscreen"''
+
+'''progressCache''' - Specifies if the Progress Bar Cache should be visible or not. (possible values can be true or false) ''default is 0''
+
+<br />
+== Example Code ==
+
+<br />
+''HTML''
+
+<source lang="html5"><div id="player_wrapper"></div></source>
+
+<br />
+''JavaScript''
+<source lang="javascript">
+wjs("#player_wrapper").addPlayer({ id: "webchimera", theme: "sleek", autoplay: 1 });
+
+wjs("#webchimera").addPlaylist("http://archive.org/download/CrayonDragonAnAnimatedShortFilmByTonikoPantoja/Crayon%20Dragon%20-%20An%20animated%20short%20film%20by%20Toniko%20Pantoja.mp4");
+</source>
