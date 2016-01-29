@@ -1,0 +1,86 @@
+<source lang="javascript">.onKeyPressed( [event] , [function] )</source>
+
+'''Description:''' Catches player key press events.
+
+<br />
+'' '''!''' In order for the key presses to be captured, the player must have focus, to get focus on the player, click it.''
+
+'' '''!''' If you wish to use this function from the start, you must use it inside [[.qmlLoaded()]].''
+
+'' '''!''' In order to prevent the default action of [[Player Hotkeys|hotkeys]], use [[.preventDefault()]].''
+
+'' '''!''' The events that end with "+" are key modifiers, so the event "ctrl+L" refers to when both "ctrl" and "L" are pressed at the same time.''
+
+'' '''!''' The "ctrl" event refers to the Control key on Windows and the Command key on Mac OS X.''
+
+'' '''!''' The "meta" event refers to the Windows key on Windows and the Control key on Mac OS X.''
+
+<br />
+== Events ==
+
+List of accepted events: '''0''', '''1''', '''2''', '''3''', '''4''', '''5''', '''6''', '''7''', '''8''', '''9''', '''a''', '''b''', '''c''', '''d''', '''e''', '''f''', '''g''', '''h''', '''i''', '''j''', '''k''', '''l''', '''m''', '''n''', '''o''', '''p''', '''q''', '''r''', '''s''', '''t''', '''u''', '''v''', '''w''', '''x''', '''y''', '''z''', '''F1''', '''F2''', '''F3''', '''F4''', '''F5''', '''F6''', '''F7''', '''F8''', '''F9''', '''F10''', '''F11''', '''F12''', '''left''', '''up''', '''right''', '''down''', '''plus''', '''minus''', '''equal''', '''bracketLeft''', '''bracketRight''', '''space''', '''esc''', '''shift''', '''ctrl''', '''meta''', '''alt''', '''shift+''', '''ctrl+''', '''meta+''', '''alt+'''
+
+<br />
+If you have any special request for a specific key that isn't in this list, please mention it [http://ask.webchimera.org/ here].
+
+<br />
+
+== Example Code ==
+
+There are 2 ways of using .onKeyPressed(), the first way uses the [target] key to attach a function to that specific key, and the second is to attach a function to all key press events and receive a string variable with the key that was pressed. Both of the methods of usage are better explained in the next two examples.
+
+<br />
+In this example, we will disable the default action of the "ctrl+up" and "ctrl+down" (normally volume increase/decrease) and hook different functions that will make the player wrapper have 50% height (if ctrl+up pressed) or 100% height (if ctrl+down pressed).
+
+<br />
+''HTML''
+
+<source lang="html5">
+<div id="player_wrapper"></div>
+</source>
+
+<br />
+''JavaScript''
+<source lang="javascript">
+wjs("#player_wrapper").addPlayer({ id: "webchimera", theme: "sleek", autoplay: 1 });
+
+wjs("#webchimera").addPlaylist("http://www.youtube.com/watch?v=ja1sjfnfjg0");
+
+wjs("#webchimera").qmlLoaded(function() {
+    this.preventDefault("key","ctrl+up",true).onKeyPressed("ctrl+up",function() {
+        document.getElementById("player_wrapper").setAttribute("style","height:50%");
+    });
+
+    this.preventDefault("key","ctrl+down",true).onKeyPressed("ctrl+down",function() {
+        document.getElementById("player_wrapper").setAttribute("style","height:100%");
+    });
+});
+</source>
+
+<br />
+
+In this example, we will attach a function to all key press events and print the key (or combination of keys) to a html span element.
+
+<br />
+''HTML''
+
+<source lang="html5">
+<div style="height: 10%"><span id="textbox" style="display:block; padding:5px; background: #ecebeb; color: #333">Key Events</span></div>
+<div id="player_wrapper" style="height: 90%"></div>
+</source>
+
+<br />
+''JavaScript''
+<source lang="javascript">
+wjs("#player_wrapper").addPlayer({ id: "webchimera", theme: "sleek", autoplay: 1 });
+
+wjs("#webchimera").addPlaylist("http://archive.org/download/CrayonDragonAnAnimatedShortFilmByTonikoPantoja/Crayon%20Dragon%20-%20An%20animated%20short%20film%20by%20Toniko%20Pantoja.mp4");
+
+var span = document.getElementById("textbox");
+
+wjs("#webchimera").qmlLoaded(function() {
+    this.onKeyPressed(function(key) {
+        span.innerHTML = "You Pressed: "+key;
+    });
+});
+</source>
