@@ -37,6 +37,6 @@ main.qml (typically located at <code>/player/themes/[theme-name]/main.qml</code>
 
 All themes come bundled with their own custom components (typically located in <code>/player/themes/[theme-name]/components/</code>) that organize the visual side of the player. These components are written in QML and can be edited. (main.qml can overwrite the parameters of these components)
 
-Keep in mind that in order for [[Player QML API]] and [[Player JavaScript API]] to work, you need to keep the id's in the theme components as they are, as many functions from the QML API reference the components by those id's.
+Keep in mind that in order for [[QML API]] and [[JavaScript API]] to work, you need to keep the id's in the theme components as they are, as many functions from the QML API reference the components by those id's.
 
 The default components are loaded with the <code>Loader.</code> identifier in <code>main.qml</code>.
