@@ -1,5 +1,4 @@
 
-<br />
 == Selectors ==
 
 '''wjs''' selectors are used to "find" (or select) HTML elements based on their ids, classes or types. It's based on the existing CSS Selectors.
