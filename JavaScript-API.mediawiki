@@ -1,4 +1,3 @@
-WebChimera NPAPI Player comes with a JavaScript Library (WebChimera.js) that offers an API with a wide range of functions.
 
 <br />
 == Selectors ==
@@ -251,7 +250,7 @@ The settings parameters can only be called as [parameters] in the [[.addPlayer()
 
 '''toolbar''' -  If the toolbar should be visible or not. ''default is 1''
 
-'''hotkeys''' -  If the [[Player Hotkeys|hotkeys]] should be enabled or not. ''default is 1''
+'''hotkeys''' -  If the [https://github.com/jaruba/WebChimeraPlayer/wiki/Hotkeys hotkeys] should be enabled or not. ''default is 1''
 
 '''debug''' - Starts the Player in Debug Mode. (you will need to install [https://technet.microsoft.com/en-us/library/bb896647.aspx DebugView] to see the log)
 
