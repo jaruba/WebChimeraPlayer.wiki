@@ -1,0 +1,79 @@
+This is the official list of hotkeys for WebChimera NPAPI Player v0.95 and later.
+
+<br />
+== Most Used ==
+
+<br />
+<code>F</code> / <code>F11</code> : Fullscreen
+
+<code>Space</code> : Pause or play movie
+
+<code>CTRL</code> + <code>Arrow Up</code> / <code>CTRL</code> + <code>Arrow Down</code> : Volume
+
+<br />
+== Mouse Actions ==
+
+<br />
+<code>Click</code> : Pause or play movie
+
+<code>Double Click</code> : Fullscreen
+
+<code>Scroll</code> : Volume (when above video) or Seek (when above progress bar)
+
+<code>Right Click</code> : Context menu
+
+<br />
+
+== Movie Navigation ==
+
+<br />
+<code>M</code> : Mute and unmute audio
+
+<code>P</code> : Play movie (from the very beginning)
+
+<code>Esc</code> : Exit full screen mode
+
+<code>[</code> , <code>]</code> / <code>-</code> , <code>+</code> : Faster, slower
+
+<code>=</code> : Normal speed
+
+<code>A</code> : Aspect ratio
+
+<code>C</code> : Crop screen
+
+<code>Z</code> : Change zoom mode
+
+<code>J</code> / <code>K</code> : Decrease / increase audio delay
+
+<code>T</code> : Show time
+
+<code>E</code> : Next Frame. Advance forward frame-by-frame
+
+<br />
+
+== Jump in Playback ==
+
+<br />
+<code>Shift</code> + <code>Arrow Left</code> / <code>Arrow Right</code> : Very short jump (3 seconds)
+
+<code>Alt</code> + <code>Arrow Left</code> / <code>Arrow Right</code> : Short jump (10 seconds)
+
+<code>Ctrl</code> + <code>Arrow Left</code> / <code>Arrow Right</code> : Medium jump (1 minute)
+
+<br />
+== Playlists and Special Commands ==
+
+<br />
+<code>Ctrl</code> + <code>L</code> : Open playlist menu
+
+<code>Ctrl</code> + <code>H</code> : Hide / unhide controls
+
+<code>N</code> : Play next movie from playlist
+
+<br />
+== Subtitles ==
+
+<br />
+<code>Alt</code> + <code>Arrow Up</code> / <code>Arrow Down</code> : Change Subtitle Size
+
+<code>G</code> / <code>H</code> : Decrease / increase subtitle delay
