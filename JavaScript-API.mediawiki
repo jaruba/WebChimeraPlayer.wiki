@@ -194,7 +194,7 @@ To add an external subtitle (supported: SUB, SRT and WebVTT) to the subtitle men
 
 === UI Functions ===
 
-'''.skin(settings)''' - Customize the player's skin with advanced parameters.
+'''[[.skin()|.skin(settings)]]''' - Customize the player's skin with advanced parameters.
 
 '''.notify(message)''' - Echo a message to the video surface. (the text fades out after a few seconds)
 
