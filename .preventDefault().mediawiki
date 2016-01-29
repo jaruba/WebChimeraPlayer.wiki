@@ -1,0 +1,72 @@
+<source lang="javascript">.preventDefault([type], [event], [bool])</source>
+
+'''Description:''' Disables / re-enables (bool ''true'', ''false'') the default actions for button click (type "click") or key press (type "key") events.
+
+<br />
+'' '''!''' If you wish to use this function from the start, you must use it inside [[.qmlLoaded()]].''
+
+<br />
+== Events ==
+
+List of accepted events for type [[.onClicked()|"click"]]: '''play''', '''prev''', '''next''', '''mute''', '''subtitles''', '''playlist''', '''fullscreen'''
+
+List of accepted events for type [[.onKeyPressed()|"key"]]: '''0''', '''1''', '''2''', '''3''', '''4''', '''5''', '''6''', '''7''', '''8''', '''9''', '''a''', '''b''', '''c''', '''d''', '''e''', '''f''', '''g''', '''h''', '''i''', '''j''', '''k''', '''l''', '''m''', '''n''', '''o''', '''p''', '''q''', '''r''', '''s''', '''t''', '''u''', '''v''', '''w''', '''x''', '''y''', '''z''', '''F1''', '''F2''', '''F3''', '''F4''', '''F5''', '''F6''', '''F7''', '''F8''', '''F9''', '''F10''', '''F11''', '''F12''', '''left''', '''up''', '''right''', '''down''', '''plus''', '''minus''', '''equal''', '''bracketLeft''', '''bracketRight''', '''space''', '''esc''', '''shift''', '''ctrl''', '''meta''', '''alt''', '''shift+''', '''ctrl+''', '''meta+''', '''alt+'''
+
+<br />
+
+== Example Code ==
+
+In this example, we will disable the default action of the "play" button then hook a different function to it that will make the player wrapper change height.
+
+<br />
+''HTML''
+
+<source lang="html5">
+<div id="player_wrapper"></div>
+</source>
+
+<br />
+''JavaScript''
+<source lang="javascript">
+wjs("#player_wrapper").addPlayer({ id: "webchimera", theme: "sleek", autoplay: 1 });
+
+wjs("#webchimera").addPlaylist("http://www.youtube.com/watch?v=ja1sjfnfjg0");
+
+wjs("#webchimera").qmlLoaded(function() {
+    
+    this.preventDefault("click","play",true).onClicked("play",function() {
+        document.getElementById("player_wrapper").setAttribute("style","height:50%");
+    });
+
+});
+</source>
+
+<br />
+
+
+In this example, we will disable the default action of the "ctrl+up" and "ctrl+down" (normally volume increase/decrease) and hook different functions that will make the player wrapper have 50% height (if ctrl+up pressed) or 100% height (if ctrl+down pressed).
+
+<br />
+''HTML''
+
+<source lang="html5">
+<div id="player_wrapper"></div>
+</source>
+
+<br />
+''JavaScript''
+<source lang="javascript">
+wjs("#player_wrapper").addPlayer({ id: "webchimera", theme: "sleek", autoplay: 1 });
+
+wjs("#webchimera").addPlaylist("http://www.youtube.com/watch?v=ja1sjfnfjg0");
+
+wjs("#webchimera").qmlLoaded(function() {
+    this.preventDefault("key","ctrl+up",true).onKeyPressed("ctrl+up",function() {
+        document.getElementById("player_wrapper").setAttribute("style","height:50%");
+    });
+
+    this.preventDefault("key","ctrl+down",true).onKeyPressed("ctrl+down",function() {
+        document.getElementById("player_wrapper").setAttribute("style","height:100%");
+    });
+});
+</source>
